@@ -1,2 +1,61 @@
-# iso-5199-api-610-heavy-duty-pump-dataset
-Open industrial process pump engineering dataset &amp; HTML5 calculators: 242 ISO 5199, API 610 OH2, G3175 paper stock, G171 sump &amp; ASME B73.1 models + 223 OEM SKUs + 10 ASTM cast alloys (CC BY 4.0).
+---
+license: cc-by-4.0
+task_categories:
+  - tabular-classification
+language:
+  - en
+tags:
+  - industrial-engineering
+  - centrifugal-pumps
+  - asme-b73-1
+  - iso-5199
+  - api-610
+  - chemical-engineering
+  - metallurgy
+  - corrosion
+pretty_name: Industrial Process Pump Engineering Dataset — ASME B73.1, ISO 5199, API 610, 223 OEM SKUs & 10 ASTM Cast Alloys (2026 Rev-A)
+---
+
+# Industrial Process Pump Engineering Reference Dataset & HTML5 Calculators (2026 Rev-A)
+
+Open-access mechanical, hydraulic, and foundry metallurgy reference dataset compiled by **[YSM Pumps Engineering (Jinan Yingsiman Machinery Co., Ltd.)](https://ysmpumps.com/)** (`Wikidata: Q141305637`) for chemical process engineers, refinery rotating-equipment specialists, pulp & paper reliability teams, and university fluid-mechanics laboratories.
+
+## Included Machine-Readable Engineering Tables, Vector Manuals & Interactive Tools
+
+1. **`ASME_B73_1_75_Pump_Size_Envelopes_2026.csv` (75 ASME B73.1 Sizes)**:
+   Standardized overall length (`CP`), centerline height (`D`), discharge height (`X`), suction-to-discharge offset (`Y`), baseplate numbers, and power-frame cross-walk across **42 Goulds 3196 (`STX/MTX/LTX/XLTX`)** and **33 Flowserve Durco Mark 3 (`1K/2K/3K`, Lo-Flo & Self-Priming)** models -> **[Live 75-Size ASME B73.1 Directory](https://ysmpumps.com/pumps/)**.
+2. **`ASME_B73_1_223_OEM_Replacement_Part_SKUs_2026.csv` (223 OEM Part Numbers)**:
+   Complete wet-end and power-end ANSI item cross-reference (`100` Volute Casing, `101` Impeller, `184` Seal Chamber/Cover, `122` Shaft, `126` Hook Sleeve, `228A` Bearing Frame) including Durco root casting codes -> **[Interactive 223-SKU OEM Part Lookup & BOM Builder](https://ysmpumps.com/ansi-pump-part-cross-reference/)** | **[223 Individual Part Pages](https://ysmpumps.com/parts/)**.
+3. **`ISO_5199_API_610_G3175_G171_242_Pump_Models_2026.csv` (242 Heavy-Duty, Metric & Cross-Brand Models)**:
+   Full nozzle, frame, hydraulic envelope, and metallurgy dataset covering:
+   - **[YSM G3175 / 3180 / 3185 Heavy-Duty Paper Stock Pumps (39 Sizes)](https://ysmpumps.com/heavy-duty-pumps/g3175-paper-stock/)** (up to 6% pulp consistency)
+   - **[YSM AC / DW / DN ISO 5199 & ISO 2858 Metric Process Pumps (78 Sizes)](https://ysmpumps.com/iso-pumps/)**
+   - **[YSM KZ API 610 (12th Ed.) OH2 Centerline Refinery Pumps (32 Sizes)](https://ysmpumps.com/api-610-pumps/kz-oh2/)**
+   - **[YSM G171 Vertical Chemical Sump & KVT VS1/VS6 Vertical Turbine Pumps (35 Sizes)](https://ysmpumps.com/vertical-pumps/)**
+   - **[YSM KM Horizontal High-Pressure Ring-Section Multistage Pumps (18 Sizes)](https://ysmpumps.com/multistage-pumps/km-series/)**
+   - **[Cross-Brand ASME B73.1 Drop-In Replacements (40 Sizes: Summit 2196, Peerless 8196, Griswold 811, Aurora 3550, PumpWorks, Goulds 3796)](https://ysmpumps.com/replacements/)**
+4. **`ASTM_10_Cast_Alloys_40_Corrosive_Chemical_Duties_2026.csv` (10 Foundry Alloys × 40 Severe Chemical Duties)**:
+   Concentration and temperature windows across `WCB`, `CF8M (316SS)`, `CF3M (316L)`, `CD4MCu Duplex`, `CN7M (Alloy 20)`, `Monel M-35-1`, `Cast Nickel CZ-100`, `Hastelloy B-2`, `Hastelloy C-276`, `Titanium Gr.2`, and `Zirconium 702C` -> **[40 Chemical Metallurgy Datasheets](https://ysmpumps.com/alloys/)** | **[Master ASTM Pump Materials Compatibility Guide](https://ysmpumps.com/resources/materials-compatibility/)**.
+5. **Three Print-Ready Vector Engineering PDF Manuals (`Rev-A 2026`)**:
+   - `YSM-G196-Goulds-3196-Parts-List-Interchangeability-Manual-RevA-2026.pdf`
+   - `YSM-D-Mark-III-Durco-Mark-3-Parts-List-Root-Alloy-Manual-RevA-2026.pdf`
+   - `YSM-ISO-5199-API-610-G3175-G171-Master-Engineering-Catalog-RevA-2026.pdf`
+6. **`index.html` — Zero-Dependency Offline/Browser Centrifugal Pump Engineering Calculators**:
+   Standalone HTML5/JS implementation of the **[5 Free Online Pump Engineering Calculators](https://ysmpumps.com/tools/)**:
+   - [Pump Affinity Laws & Impeller Trim Diameter Calculator](https://ysmpumps.com/tools/pump-affinity-laws-impeller-trim-calculator/)
+   - [NPSHa Altitude, Vapor Pressure & Cavitation Margin Calculator](https://ysmpumps.com/tools/npsha-cavitation-margin-calculator/)
+   - [ASTM Cast Alloy Chemical Corrosion Selector](https://ysmpumps.com/tools/chemical-pump-alloy-corrosion-selector/)
+   - [ASME B73.1 Envelope (AA–A120) & Cross-Brand Frame Matcher](https://ysmpumps.com/tools/ansi-b73-1-dimensional-envelope-frame-matcher/)
+   - [223-SKU OEM Part Cross-Reference & BOM Builder](https://ysmpumps.com/tools/ansi-b73-1-oem-part-cross-reference-bom-builder/)
+
+## Citation (BibTeX)
+
+```bibtex
+@dataset{ysm_pumps_industrial_engineering_2026,
+  author       = {{YSM Pumps Technical Editorial Team}},
+  title        = {{Industrial Process Pump Engineering Dataset: ASME B73.1, ISO 5199, API 610, 223 OEM SKUs and 10 ASTM Cast Alloys (Rev-A 2026)}},
+  year         = {2026},
+  publisher    = {Jinan Yingsiman Machinery Co., Ltd. (YSM Pumps)},
+  url          = {https://ysmpumps.com/tools/}
+}
+```

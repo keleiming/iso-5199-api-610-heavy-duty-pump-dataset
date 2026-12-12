@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this engineering dataset or calculator suite, please cite it as below."
+title: "Industrial Process Pump Engineering Dataset: ASME B73.1, ISO 5199, API 610, 223 OEM SKUs & 10 ASTM Cast Alloys"
+version: "2026.12-RevA"
+date-released: 2026-12-12
+url: "https://ysmpumps.com/tools/"
+repository-code: "https://huggingface.co/datasets/ysmpumps/asme-b73-1-pump-envelope-and-cast-alloys"
+license: CC-BY-4.0
+authors:
+  - name: "YSM Pumps Technical Editorial Team (Jinan Yingsiman Machinery Co., Ltd.)"
+    website: "https://ysmpumps.com/"
+keywords:
+  - "ASME B73.1"
+  - "ISO 5199"
+  - "API 610"
+  - "centrifugal pumps"
+  - "Goulds 3196"
+  - "Durco Mark 3"
+  - "ASTM cast alloys"

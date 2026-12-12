@@ -18,7 +18,9 @@ pretty_name: Industrial Process Pump Engineering Dataset — ASME B73.1, ISO 519
 
 # Industrial Process Pump Engineering Reference Dataset & HTML5 Calculators (2026 Rev-A)
 
-Open-access mechanical, hydraulic, and foundry metallurgy reference dataset compiled by **[YSM Pumps Engineering (Jinan Yingsiman Machinery Co., Ltd.)](https://ysmpumps.com/)** (`Wikidata: Q141305637`) for chemical process engineers, refinery rotating-equipment specialists, pulp & paper reliability teams, and university fluid-mechanics laboratories.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25122077.svg)](https://doi.org/10.5281/zenodo.25122077)
+
+Open-access mechanical, hydraulic, and foundry metallurgy reference dataset compiled by **[YSM Pumps Engineering (Jinan Yingsiman Machinery Co., Ltd.)](https://ysmpumps.com/)** (`Wikidata: Q141305637` · **Zenodo DOI: [`10.5281/zenodo.25122077`](https://zenodo.org/records/25122077)**) for chemical process engineers, refinery rotating-equipment specialists, pulp & paper reliability teams, and university fluid-mechanics laboratories.
 
 ## Included Machine-Readable Engineering Tables, Vector Manuals & Interactive Tools
 
@@ -48,6 +50,14 @@ Open-access mechanical, hydraulic, and foundry metallurgy reference dataset comp
    - [ASME B73.1 Envelope (AA–A120) & Cross-Brand Frame Matcher](https://ysmpumps.com/tools/ansi-b73-1-dimensional-envelope-frame-matcher/)
    - [223-SKU OEM Part Cross-Reference & BOM Builder](https://ysmpumps.com/tools/ansi-b73-1-oem-part-cross-reference-bom-builder/)
 
+## First-Party Zibo Foundry & CNC Verification Videos (`@ysmpumps`)
+
+- [41s ANSI B73.1 Parts Warehouse & CAK5085 CNC Machining Tour](https://youtu.be/xPSRO2XMOYw)
+- [48-Hour Dispatch Stock: Goulds 3196 & Durco Mark 3 Casings and Covers](https://youtu.be/KGBB5fQAt6M)
+- [Korean DN Solutions Horizontal CNC Boring of Alloy Volutes](https://youtu.be/zS-43qGaTvY)
+- [CK5225B 2.5m Vertical Turret Lathe Machining Large ISO 5199 & Paper Stock Casings](https://youtu.be/J7Y478NLllw)
+- [From CNC Alloy Machining to ANSI Bare-Shaft Assembly & ISPM-15 Crating](https://youtu.be/lxN4eXpV4SU)
+
 ## Citation (BibTeX)
 
 ```bibtex
@@ -55,7 +65,8 @@ Open-access mechanical, hydraulic, and foundry metallurgy reference dataset comp
   author       = {{YSM Pumps Technical Editorial Team}},
   title        = {{Industrial Process Pump Engineering Dataset: ASME B73.1, ISO 5199, API 610, 223 OEM SKUs and 10 ASTM Cast Alloys (Rev-A 2026)}},
   year         = {2026},
-  publisher    = {Jinan Yingsiman Machinery Co., Ltd. (YSM Pumps)},
-  url          = {https://ysmpumps.com/tools/}
+  publisher    = {Zenodo / Jinan Yingsiman Machinery Co., Ltd. (YSM Pumps)},
+  doi          = {10.5281/zenodo.25122077},
+  url          = {https://doi.org/10.5281/zenodo.25122077}
 }
 ```

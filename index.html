@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Industrial Process Pump Engineering Dataset &amp; Calculators (ASME B73.1, ISO 5199, API 610, ASTM Alloys)</title>
+<meta name="description" content="Open-access centrifugal process pump dimensional, hydraulic and ASTM cast alloy reference covering 75 ASME B73.1 sizes, 242 ISO 5199 / API 610 / G3175 / G171 models, 223 OEM part numbers and 10 corrosion-resistant alloys." />
+<style>
+:root{--navy:#0f2942;--blue:#0284c7;--bg:#f8fafc;--card:#ffffff;--line:#cbd5e1;--text:#0f172a;--muted:#475569}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+header{background:var(--navy);color:#fff;padding:2.2rem 1.25rem}
+.wrap{max-width:1180px;margin:0 auto}
+.badge{display:inline-block;background:#0369a1;color:#e0f2fe;font-size:.76rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:.25rem .65rem;border-radius:4px;margin-bottom:.6rem}
+h1{margin:.2rem 0 .6rem;font-size:1.85rem;line-height:1.25}
+header p{margin:0;color:#cbd5e1;max-width:920px;font-size:.98rem}
+.nav-links{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.1rem}
+.nav-links a{background:rgba(255,255,255,.12);color:#fff;text-decoration:none;padding:.42rem .8rem;border-radius:6px;font-size:.85rem;font-weight:600;border:1px solid rgba(255,255,255,.2)}
+.nav-links a:hover{background:var(--blue)}
+main{padding:1.6rem 1.25rem 3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1.35rem;margin-bottom:1.4rem;box-shadow:0 1px 3px rgba(15,23,42,.04)}
+h2{margin:0 0 .75rem;color:var(--navy);font-size:1.3rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.9rem}
+.hub-item{border:1px solid #e2e8f0;border-left:4px solid var(--navy);border-radius:8px;padding:.85rem 1rem;background:#fcfdff}
+.hub-item strong{display:block;font-size:.96rem;margin-bottom:.25rem}
+.hub-item a{color:var(--blue);font-weight:600;text-decoration:none}
+.hub-item a:hover{text-decoration:underline}
+.hub-item span{display:block;font-size:.83rem;color:var(--muted)}
+label{display:block;font-size:.82rem;font-weight:600;color:#1e293b;margin-bottom:.25rem}
+input,select{width:100%;padding:.55rem .7rem;border:1px solid var(--line);border-radius:6px;font-size:.92rem}
+.out{background:var(--navy);color:#f8fafc;padding:.95rem 1.15rem;border-radius:8px;margin-top:.85rem;font-size:.93rem}
+.out b{color:#38bdf8}
+table{width:100%;border-collapse:collapse;font-size:.87rem;margin-top:.75rem}
+th,td{border:1px solid #e2e8f0;padding:.52rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;color:var(--navy);font-weight:700}
+.table-wrap{overflow-x:auto}
+footer{border-top:1px solid var(--line);padding:1.4rem 1.25rem;text-align:center;font-size:.85rem;color:var(--muted);background:#fff}
+footer a{color:var(--navy);font-weight:600}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="badge">CC BY 4.0 Open Engineering Reference · Rev-A 2026</span>
+    <h1>Industrial Process Pump Engineering Dataset &amp; Interactive Calculators</h1>
+    <p>Open mechanical, hydraulic, and ASTM cast metallurgy reference covering <strong>75 ASME B73.1 chemical pump sizes</strong>, <strong>223 OEM spare part SKUs</strong>, <strong>242 ISO 5199 / API 610 OH2 / G3175 paper stock / G171 vertical sump &amp; cross-brand replacement models</strong>, and <strong>10 corrosion-resistant foundry alloys</strong> — compiled by YSM Pumps Engineering (Jinan Yingsiman Machinery Co., Ltd., Zibo Foundry &amp; CNC Works).</p>
+    <nav class="nav-links" aria-label="Primary Engineering Directories">
+      <a href="https://ysmpumps.com/pumps/">75 ASME B73.1 Pump Sizes</a>
+      <a href="https://ysmpumps.com/ansi-pump-part-cross-reference/">223 OEM Part Cross-Reference</a>
+      <a href="https://ysmpumps.com/iso-pumps/">78 ISO 5199 / 2858 Metric Pumps</a>
+      <a href="https://ysmpumps.com/api-610-pumps/kz-oh2/">32 API 610 OH2 Refinery Pumps</a>
+      <a href="https://ysmpumps.com/heavy-duty-pumps/g3175-paper-stock/">39 G3175 Paper Stock Pumps</a>
+      <a href="https://ysmpumps.com/vertical-pumps/">35 Vertical Sump &amp; VS1/VS6</a>
+      <a href="https://ysmpumps.com/alloys/">10 Alloys &times; 40 Chemicals</a>
+      <a href="https://ysmpumps.com/tools/">5 Online Calculators</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card">
+    <h2>1. Live Interactive Pump Affinity Laws &amp; NPSHa Altitude Margin Calculators</h2>
+    <div class="grid">
+      <div>
+        <label for="q1">Rated Flow Q1 (m&sup3;/h or GPM)</label>
+        <input id="q1" type="number" value="120" step="1" oninput="runAffinity()" />
+      </div>
+      <div>
+        <label for="h1">Rated Head H1 (m or ft)</label>
+        <input id="h1" type="number" value="55" step="0.5" oninput="runAffinity()" />
+      </div>
+      <div>
+        <label for="p1">Shaft Power P1 (kW or HP)</label>
+        <input id="p1" type="number" value="26" step="0.5" oninput="runAffinity()" />
+      </div>
+      <div>
+        <label for="ratio">Speed or Trim Ratio (N2/N1 or D2/D1)</label>
+        <input id="ratio" type="number" value="0.92" step="0.01" min="0.5" max="1.3" oninput="runAffinity()" />
+      </div>
+    </div>
+    <div id="aff-out" class="out"></div>
+
+    <div class="grid" style="margin-top:1rem">
+      <div>
+        <label for="elev">Site Elevation Above Sea Level (m)</label>
+        <input id="elev" type="number" value="1200" step="50" oninput="runNpsh()" />
+      </div>
+      <div>
+        <label for="hs">Static Suction Head (+flooded / -lift, m)</label>
+        <input id="hs" type="number" value="2.5" step="0.1" oninput="runNpsh()" />
+      </div>
+      <div>
+        <label for="hvp">Liquid Vapor Pressure Head Hvp (m)</label>
+        <input id="hvp" type="number" value="1.8" step="0.1" oninput="runNpsh()" />
+      </div>
+      <div>
+        <label for="hf">Suction Piping Friction Loss Hf (m)</label>
+        <input id="hf" type="number" value="0.9" step="0.1" oninput="runNpsh()" />
+      </div>
+    </div>
+    <div id="npsh-out" class="out"></div>
+  </section>
+
+  <section class="card">
+    <h2>2. Master Engineering Directories &amp; Print-Ready Vector PDF Manuals (Rev-A 2026)</h2>
+    <div class="grid">
+      <div class="hub-item">
+        <strong>ASME B73.1 Size-Code Directory (75 Models)</strong>
+        <span>42 Goulds 3196 (YSM G196) &amp; 33 Flowserve Durco Mark 3 (YSM D Mark III) dimensional datasheets.</span>
+        <a href="https://ysmpumps.com/pumps/">Open 75-Size Directory &rarr;</a>
+      </div>
+      <div class="hub-item">
+        <strong>223 OEM Spare Part SKUs &amp; BOM Lookup</strong>
+        <span>Item 100 casings, 101 impellers, 184 BigBore covers, 122 shafts, 126 hook sleeves &amp; bearing frames.</span>
+        <a href="https://ysmpumps.com/parts/">Browse 223 Part Numbers &rarr;</a>
+      </div>
+      <div class="hub-item">
+        <strong>ISO 5199 &amp; ISO 2858 Metric Process Pumps (78 Sizes)</strong>
+        <span>YSM AC single-stage chemical (34), DW wear-resistant slurry (24) &amp; DN non-clogging solids (20).</span>
+        <a href="https://ysmpumps.com/iso-pumps/">Open ISO 5199 Directory &rarr;</a>
+      </div>
+      <div class="hub-item">
+        <strong>API 610 (12th Ed.) OH2 Refinery Pumps (32 Sizes)</strong>
+        <span>Centerline-supported YSM KZ overhung petrochemical pumps with Class 300# RF flanges to 450 &deg;C.</span>
+        <a href="https://ysmpumps.com/api-610-pumps/kz-oh2/">Open API 610 OH2 Directory &rarr;</a>
+      </div>
+      <div class="hub-item">
+        <strong>G3175 / 3180 / 3185 Paper Stock Pumps (39 Sizes)</strong>
+        <span>Contoured open-impeller pulp stock &amp; black/green liquor pumps up to 6% consistency (Groups S–XL).</span>
+        <a href="https://ysmpumps.com/heavy-duty-pumps/g3175-paper-stock/">Open Paper Stock Directory &rarr;</a>
+      </div>
+      <div class="hub-item">
+        <strong>Vertical Sump (G171) &amp; VS1/VS6 Turbine (KVT)</strong>
+        <span>35 submerged chemical pit &amp; multistage vertical bowl/can pump specifications.</span>
+        <a href="https://ysmpumps.com/vertical-pumps/">Open Vertical Pump Directory &rarr;</a>
+      </div>
+      <div class="hub-item">
+        <strong>KM Ring-Section Multistage Pumps (18 Models)</strong>
+        <span>High-pressure horizontal diffuser pumps up to 850 m TDH for boiler feed, RO &amp; mine dewatering.</span>
+        <a href="https://ysmpumps.com/multistage-pumps/km-series/">Open Multistage Directory &rarr;</a>
+      </div>
+      <div class="hub-item">
+        <strong>Cross-Brand ASME B73.1 Replacements (40 Sizes)</strong>
+        <span>Bolt-for-bolt replacements for Summit 2196, Peerless 8196, Griswold 811, Aurora 3550, PumpWorks &amp; 3796.</span>
+        <a href="https://ysmpumps.com/replacements/">Open Cross-Brand Matrix &rarr;</a>
+      </div>
+      <div class="hub-item">
+        <strong>ASTM Pump Materials Compatibility &amp; 40 Chemicals</strong>
+        <span>CF8M, CD4MCu Duplex, CN7M Alloy 20, Monel, Nickel, Hastelloy B-2/C-276, Titanium Gr.2 &amp; Zirconium 702C.</span>
+        <a href="https://ysmpumps.com/resources/materials-compatibility/">Compatibility Chart &rarr;</a> · <a href="https://ysmpumps.com/alloys/">40 Fluid Guides &rarr;</a>
+      </div>
+      <div class="hub-item">
+        <strong>Zibo Foundry Case Studies &amp; Dispatch Logs</strong>
+        <span>Verified XRF PMI, .002&Prime; Lo-Flo bench calibration, C-276 CNC boring &amp; ISPM-15 export crating records.</span>
+        <a href="https://ysmpumps.com/resources/pump-case-studies/">6 Case Studies &rarr;</a> · <a href="https://ysmpumps.com/recent-shipments/">Dispatch Log &rarr;</a>
+      </div>
+      <div class="hub-item">
+        <strong>Vector PDF BOM Manual #1 &amp; #2 (ANSI 3196 &amp; Mark 3)</strong>
+        <span>Direct searchable PDF downloads (zero email gate).</span>
+        <a href="https://ysmpumps.com/wp-content/uploads/ysm-docs/YSM-G196-Goulds-3196-Parts-List-Interchangeability-Manual-RevA-2026.pdf">G196 / 3196 PDF</a> · <a href="https://ysmpumps.com/wp-content/uploads/ysm-docs/YSM-D-Mark-III-Durco-Mark-3-Parts-List-Root-Alloy-Manual-RevA-2026.pdf">D Mark III PDF</a>
+      </div>
+      <div class="hub-item">
+        <strong>Vector PDF Catalog #3 (ISO 5199 / API 610 / G3175)</strong>
+        <span>Consolidated master catalog for 202 metric &amp; heavy-duty pump models.</span>
+        <a href="https://ysmpumps.com/wp-content/uploads/ysm-docs/YSM-ISO-5199-API-610-G3175-G171-Master-Engineering-Catalog-RevA-2026.pdf">Download Master Catalog PDF &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>3. Quick ASTM Foundry Cast Alloy Selector (Filter by Acid / Chloride / Slurry Service)</h2>
+    <input id="alloy-q" type="text" placeholder="Filter by alloy, ASTM grade, or chemical (e.g. sulfuric, hydrochloric, hypochlorite, phosphoric, caustic, duplex, C-276, titanium)..." oninput="filterAlloys()" />
+    <div class="table-wrap">
+      <table id="alloy-tbl">
+        <thead>
+          <tr><th>Cast Alloy</th><th>ASTM Spec</th><th>Primary Corrosive Service Envelope</th><th>Critical Limitation</th><th>Typical Foundry Lead Time</th><th>Datasheet</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>CF8M / CF3M (316/316L)</strong></td><td>ASTM A744 CF8M / CF3M</td><td>Nitric acid, organic acids, mild caustics, food/pharma solvents</td><td>Chloride pitting &gt;55 &deg;C; unsuitable for HCl or 20–80% H2SO4</td><td>48-Hour Stock</td><td><a href="https://ysmpumps.com/alloys/">View CF8M Guides</a></td></tr>
+          <tr><td><strong>CD4MCu / CD4MCuN Duplex</strong></td><td>ASTM A890 Gr. 1A / 1B</td><td>Phosphoric acid gypsum slurry, FGD scrubber, SX-EW copper leach, seawater (PREN &ge;35)</td><td>Max 315 &deg;C; unsuitable for reducing HCl</td><td>48-Hour Stock</td><td><a href="https://ysmpumps.com/alloys/cd4mcu-duplex-phosphoric-acid-gypsum-slurry-pumps/">Phosphoric Slurry</a></td></tr>
+          <tr><td><strong>CN7M (Cast Alloy 20)</strong></td><td>ASTM A744 Gr. CN7M</td><td>Sulfuric acid (10–98% up to 65–80 &deg;C), mixed nitric-sulfuric nitration</td><td>Avoid HCl &amp; high-chloride pitting duties</td><td>2–3 Weeks</td><td><a href="https://ysmpumps.com/alloys/">Alloy 20 Guides</a></td></tr>
+          <tr><td><strong>Monel M-35-1</strong></td><td>ASTM A494 Gr. M-35-1</td><td>De-aerated hydrofluoric acid (HF alkylation), alkalis, dry halogens, brine</td><td>Rapid attack if dissolved oxygen or Fe3+ oxidizers are present</td><td>2–3 Weeks</td><td><a href="https://ysmpumps.com/alloys/">Monel HF Guide</a></td></tr>
+          <tr><td><strong>Cast Nickel CZ-100</strong></td><td>ASTM A494 Gr. CZ-100</td><td>50–73% hot caustic soda (NaOH) &amp; KOH evaporators up to 150+ &deg;C</td><td>Attacked by oxidizing acids (HNO3) &amp; ammonia</td><td>3 Weeks</td><td><a href="https://ysmpumps.com/alloys/">Nickel Caustic Guide</a></td></tr>
+          <tr><td><strong>Hastelloy B-2 (N-12MV)</strong></td><td>ASTM A494 Gr. N-12MV</td><td>Pure reducing hydrochloric acid (0–37% HCl to boiling), AlCl3 catalysts</td><td>Zero tolerance for Fe3+, Cu2+, Cl2 or aeration</td><td>3–4 Weeks</td><td><a href="https://ysmpumps.com/alloys/">B-2 HCl Guide</a></td></tr>
+          <tr><td><strong>Hastelloy C-276 (CW-12MW)</strong></td><td>ASTM A494 Gr. CW-12MW</td><td>Mixed oxidizing/reducing acids, FeCl3-contaminated HCl, wet sour chlorine gas</td><td>Avoid boiling &gt;65% nitric acid</td><td>2–4 Weeks (Select Stock)</td><td><a href="https://ysmpumps.com/alloys/hastelloy-c276-wet-chlorine-chlorinated-brine-pumps/">C-276 Wet Chlorine</a></td></tr>
+          <tr><td><strong>Titanium Grade C-2</strong></td><td>ASTM B367 Gr. C-2</td><td>Sodium hypochlorite (NaOCl bleach), ClO2 pulp bleaching, wet chlorine brine, seawater</td><td>Never use in dry Cl2, HF/fluorides, or hot reducing HCl</td><td>3–4 Weeks (Vacuum Pour)</td><td><a href="https://ysmpumps.com/alloys/titanium-grade-2-sodium-hypochlorite-bleach-pumps/">Ti Bleach Guide</a></td></tr>
+          <tr><td><strong>Zirconium Grade 702C</strong></td><td>ASTM B752 Gr. 702C</td><td>Hot oxidizer-free HCl, 0–70% H2SO4 to boiling, acetic acid/anhydride, urea</td><td>Severe attack from &gt;5 ppm F- fluoride or FeCl3</td><td>4 Weeks (Vacuum Pour)</td><td><a href="https://ysmpumps.com/titanium-and-zirconium-chemical-pumps/">Zr702C Reference</a></td></tr>
+          <tr><td><strong>WCB Carbon Steel</strong></td><td>ASTM A216 Gr. WCB</td><td>Refinery hydrocarbons, heat-transfer oils, ambient &gt;93% concentrated H2SO4</td><td>Rapid corrosion in dilute acids &amp; aqueous brines</td><td>48h–10 Days</td><td><a href="https://ysmpumps.com/api-610-pumps/kz-oh2/">API 610 WCB Pumps</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  Published under CC BY 4.0 / MIT by <a href="https://ysmpumps.com/">YSM Pumps (Jinan Yingsiman Machinery Co., Ltd.)</a> · <a href="https://ysmpumps.com/llms-full.txt">Machine-Readable Catalog (llms-full.txt)</a> · <a href="https://www.wikidata.org/wiki/Q141305637">Wikidata Q141305637</a>
+</footer>
+
+<script>
+function runAffinity(){
+  var q1=parseFloat(document.getElementById('q1').value)||0;
+  var h1=parseFloat(document.getElementById('h1').value)||0;
+  var p1=parseFloat(document.getElementById('p1').value)||0;
+  var r=parseFloat(document.getElementById('ratio').value)||1;
+  var q2=(q1*r).toFixed(1), h2=(h1*r*r).toFixed(1), p2=(p1*r*r*r).toFixed(2);
+  var warn=r<0.75?' (Warning: Trim below 75% max diameter typically degrades vane overlap efficiency — verify minimum cutwater clearance.)':'';
+  document.getElementById('aff-out').innerHTML='Affinity Law Scaling at Ratio <b>'+r.toFixed(2)+'</b> &rarr; New Flow Q2 = <b>'+q2+'</b> | New Head H2 = <b>'+h2+'</b> | New Shaft Power P2 = <b>'+p2+'</b>'+warn;
+}
+function runNpsh(){
+  var el=parseFloat(document.getElementById('elev').value)||0;
+  var hs=parseFloat(document.getElementById('hs').value)||0;
+  var hvp=parseFloat(document.getElementById('hvp').value)||0;
+  var hf=parseFloat(document.getElementById('hf').value)||0;
+  var hatm=10.33*Math.pow(1-0.0000225577*el,5.25588);
+  var npsha=hatm+hs-hvp-hf;
+  document.getElementById('npsh-out').innerHTML='Barometric Head at <b>'+el+' m</b> Elevation = <b>'+hatm.toFixed(2)+' m</b> &rarr; Available <b>NPSHa = '+npsha.toFixed(2)+' m ('+(npsha*3.28084).toFixed(1)+' ft)</b>. Maintain NPSHa &ge; NPSHr + 1.0 m (3.3 ft) cavitation margin.';
+}
+function filterAlloys(){
+  var q=(document.getElementById('alloy-q').value||'').toLowerCase();
+  var rows=document.querySelectorAll('#alloy-tbl tbody tr');
+  for(var i=0;i<rows.length;i++){
+    rows[i].style.display=rows[i].textContent.toLowerCase().indexOf(q)>=0?'':'none';
+  }
+}
+runAffinity();runNpsh();
+</script>
+</body>
+</html>

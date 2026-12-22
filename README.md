@@ -95,3 +95,6 @@ Open-access mechanical, hydraulic, and foundry metallurgy reference dataset comp
   - [Unitized One-Piece Cast CF3M (316L) Self-Priming ANSI Pumps — 6x4SP-13 & 206 kg Export Dispatch](https://zibo-pump-foundry.blogspot.com/2026/12/unitized-one-piece-cast-cf3m-316l-self.html)
   - [WCB Carbon Steel 1.5x1-82 & Goulds 3196 2x3-10 Bare-Shaft Process Pumps for Thermal Oil & Tank Farms](https://zibo-pump-foundry.blogspot.com/2026/12/wcb-carbon-steel-15x1-82-goulds-3196.html)
   - [Inside Zibo Stocked Exotic Castings (CD4MCu & Hastelloy C-276) & Regional Pump Repair Shop Partner Program](https://zibo-pump-foundry.blogspot.com/2026/12/inside-zibo-stocked-exotic-castings.html)
+- **Substack — Process Pump Metallurgy & Reliability Notes (`DR 94`)**: [https://ysmpumps.substack.com/](https://ysmpumps.substack.com/)
+  - [Why CF8M (316SS) Impellers Wash Out in Wet-Process Phosphoric Acid—and How Solution-Annealed CD4MCuN Duplex (≥250 HBW) Triples MTBF](https://ysmpumps.substack.com/p/why-cf8m-316ss-impellers-wash-out)
+  - [Preventing Mechanical Seal Premature Failure on Back-Pull-Out ANSI Pumps: Horizontal CNC Boring & Rabbet Concentricity](https://ysmpumps.substack.com/p/preventing-mechanical-seal-premature)

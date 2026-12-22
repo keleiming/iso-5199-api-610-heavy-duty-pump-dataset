@@ -70,3 +70,18 @@ Open-access mechanical, hydraulic, and foundry metallurgy reference dataset comp
   url          = {https://doi.org/10.5281/zenodo.25122077}
 }
 ```
+
+## Official Technical Documentation Mirrors, Engineering Handbooks & Slide Atlases
+
+- **Read the Docs (6-Chapter Engineering Reference)**: [ASME B73.1, EN ISO 5199 & API 610 Engineering Documentation](https://asme-b73-1-pump-engineering.readthedocs.io/en/latest/) | [GitHub Source Repository](https://github.com/keleiming/asme-b73-1-pump-engineering)
+- **Field MRO & Clearance Handbook Repository**: [Chemical Process Pump Field MRO, Durco Mark 3 .002" Axial Clearance, Seal Concentricity & Missing Nameplate Handbook](https://github.com/keleiming/chemical-pump-mro-handbook)
+- **Hashnode Engineering Blog**: [YSM Pumps Engineering Blog](https://ysmpumps.hashnode.dev/)
+  - [Implementing Centrifugal Pump Affinity Laws, Impeller Trim Limits & Altitude NPSHa Corrections in Zero-Dependency JavaScript](https://ysmpumps.hashnode.dev/implementing-centrifugal-pump-affinity-laws-impeller-trim-limits-altitude-npsha-corrections-in-zero-dependency-javascript)
+  - [Structuring Machine-Readable Industrial Engineering Catalogs: Sharded llms.txt, Markdown Negotiation & Schema.org PropertyValue](https://ysmpumps.hashnode.dev/structuring-machine-readable-industrial-engineering-catalogs-sharded-llms-txt-markdown-negotiation-schema-org-propertyvalue)
+- **HackMD Quick Reference Cheat Sheets**:
+  - [ASME B73.1, EN ISO 5199 & API 610 Pump Dimensional & OEM Crosswalk Cheat Sheet](https://hackmd.io/@ysmpumps/rJRFuzdbmg)
+  - [ASTM Cast Pump Alloy Selection & Chemical Corrosion Limits Quick Reference](https://hackmd.io/@ysmpumps/SJgiktfOZXe)
+- **Speaker Deck (3 Vector Engineering Slide Atlases)**: [keleiming on Speaker Deck](https://speakerdeck.com/keleiming)
+  - [ASTM Cast Alloy Selection Atlas for Sulfuric, Phosphoric, Halide & Slurry Process Pumps (10 Alloys x 40 Duties)](https://speakerdeck.com/keleiming/ysm-astm-10-cast-alloys-chemical-pump-selection-atlas-16x9-deck-2026)
+  - [ASME B73.1 vs. EN ISO 5199 vs. API 610 (12th Ed. OH2) Centrifugal Process Pump Selection Benchmark](https://speakerdeck.com/keleiming/ysm-asme-b73-1-vs-iso-5199-vs-api-610-oh2-selection-benchmark-16x9-deck-2026)
+  - [EN ISO 5199, API 610 OH2, G3175 Paper Stock & G171 Vertical Sump Process Pumps Master Engineering Catalog](https://speakerdeck.com/keleiming/ysm-iso-5199-api-610-g3175-g171-master-engineering-catalog-reva-2026)

@@ -103,3 +103,7 @@ Open-access mechanical, hydraulic, and foundry metallurgy reference dataset comp
   - [2. Seal-Chamber Rabbet Concentricity & API 682 Flush Plans](https://ysm-pumps.gitbook.io/ysm-pumps-docs/2.-seal-chamber-rabbet-concentricity-and-api-682-flush-plans)
   - [3. Corroded or Missing Pump Nameplate 6-Step Caliper ID](https://ysm-pumps.gitbook.io/ysm-pumps-docs/3.-corroded-or-missing-pump-nameplate-6-step-caliper-id)
   - [4. Cross-Brand ASME B73.1 Baseplate Drop-In Verification](https://ysm-pumps.gitbook.io/ysm-pumps-docs/4.-cross-brand-asme-b73.1-baseplate-drop-in-verification)
+- **Gravatar Verified Foundry Engineering Profile (`DR 97`)**: [https://gravatar.com/ysmpumps](https://gravatar.com/ysmpumps)
+- **Medium Engineering Guides (`DR 94`)**: [https://medium.com/@keleiming3](https://medium.com/@keleiming3)
+  - [How to Cross-Reference Goulds 3196 & Flowserve Durco Mark 3 Wet-End Castings Without OEM Assembly Drawings](https://medium.com/@keleiming3/how-to-cross-reference-goulds-3196-flowserve-durco-mark-3-wet-end-castings-without-oem-assembly-439e7ad907bd)
+  - [Selecting Heavy-Duty Paper Stock & Liquor Pumps (3175 Pattern vs. EN ISO 5199) for Pulp Mills](https://medium.com/@keleiming3/selecting-heavy-duty-paper-stock-liquor-pumps-3175-pattern-vs-en-iso-5199-for-pulp-mills-a3bc54bee481)

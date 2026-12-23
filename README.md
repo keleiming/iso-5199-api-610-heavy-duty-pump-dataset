@@ -98,3 +98,8 @@ Open-access mechanical, hydraulic, and foundry metallurgy reference dataset comp
 - **Substack — Process Pump Metallurgy & Reliability Notes (`DR 94`)**: [https://ysmpumps.substack.com/](https://ysmpumps.substack.com/)
   - [Why CF8M (316SS) Impellers Wash Out in Wet-Process Phosphoric Acid—and How Solution-Annealed CD4MCuN Duplex (≥250 HBW) Triples MTBF](https://ysmpumps.substack.com/p/why-cf8m-316ss-impellers-wash-out)
   - [Preventing Mechanical Seal Premature Failure on Back-Pull-Out ANSI Pumps: Horizontal CNC Boring & Rabbet Concentricity](https://ysmpumps.substack.com/p/preventing-mechanical-seal-premature)
+- **GitBook — Chemical Process Pump Field MRO & .002" Clearance Handbook (`DR 92`)**: [https://ysm-pumps.gitbook.io/ysm-pumps-docs/](https://ysm-pumps.gitbook.io/ysm-pumps-docs/)
+  - [1. Durco Mark 3 Reverse-Vane .002" Axial Clearance Calibration](https://ysm-pumps.gitbook.io/ysm-pumps-docs/1.-durco-mark-3-reverse-vane-.002-axial-clearance-calibration)
+  - [2. Seal-Chamber Rabbet Concentricity & API 682 Flush Plans](https://ysm-pumps.gitbook.io/ysm-pumps-docs/2.-seal-chamber-rabbet-concentricity-and-api-682-flush-plans)
+  - [3. Corroded or Missing Pump Nameplate 6-Step Caliper ID](https://ysm-pumps.gitbook.io/ysm-pumps-docs/3.-corroded-or-missing-pump-nameplate-6-step-caliper-id)
+  - [4. Cross-Brand ASME B73.1 Baseplate Drop-In Verification](https://ysm-pumps.gitbook.io/ysm-pumps-docs/4.-cross-brand-asme-b73.1-baseplate-drop-in-verification)
